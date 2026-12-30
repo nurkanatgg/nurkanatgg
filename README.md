@@ -1,4 +1,4 @@
-# Nurkanat Baysenkul
+# Nurkanat Baisenkul
 
 Cloud-native security engineer based in Almaty, Kazakhstan.
 
