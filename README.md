@@ -1,13 +1,7 @@
 # Nurkanat Baysenkul
 
-Cloud-native security engineer based in Almaty, Kazakhstan. I review security
-architecture across hundreds of engineering teams at Kazakhstan's largest
-bank, and I build the controls as well as auditing them — Kubernetes
-security, Vault-backed secrets and PKI, and open-source tooling in Rust, C,
-and Python.
+Cloud-native security engineer based in Almaty, Kazakhstan.
 
-- 🔐 Ran on-premise evaluations of two Kubernetes security platforms (Luntry, Aqua Security) end to end for a production bank environment
-- 🔑 HashiCorp Vault, PKI, SAST wired into CI/CD, and hands-on DevOps hardening enterprise infrastructure
 - 📄 IEEE-indexed research (ICECCO 2026) on grounding LLM agents in knowledge graphs — [ORCID](https://orcid.org/0009-0000-8386-4960)
 - 🌐 Portfolio: **[nurkanat.gg](https://nurkanat.gg)** · LinkedIn: **[nurkanatgg](https://www.linkedin.com/in/nurkanatgg/)**
 
